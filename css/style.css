@@ -1,0 +1,137 @@
+* {
+  box-sizing: border-box;
+  /* margin: auto; */
+}
+body {
+  background: linear-gradient(to right, #c8cccf, #97a3a3);
+  opacity: 1;
+}
+.container {
+  width: 1440px;
+  height: 926px;
+  text-align: center;
+}
+.right img {
+  position: absolute;
+  width: 537.3952026367188px;
+  height: 512px;
+  opacity: 1;
+  left: 838.6px;
+}
+.left {
+  position: absolute;
+  width: 756px;
+  height: 310px;
+  gap: 16px;
+  angle: 0 deg;
+  opacity: 1;
+  top: 64px;
+  left: 295px;
+}
+h1 {
+  font-family: Poppins;
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 88px;
+  leading-trim: NONE;
+  line-height: 104px;
+  letter-spacing: 0%;
+}
+p {
+  font-family: Poppins;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 24px;
+  leading-trim: NONE;
+  line-height: 100%;
+  letter-spacing: 0%;
+}
+.btn {
+  font-family: Poppins;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 24px;
+  leading-trim: NONE;
+  line-height: 18px;
+  letter-spacing: 0%;
+  /* color: #FFFFFF; */
+  color: #ffffff;
+}
+.left a {
+  display: inline-block;
+  width: 182px;
+  height: 66px;
+  border-radius: 36px;
+  padding: 24px 48px;
+  background-color: #363830; /* أضفت خلفية لتكون مرئية */
+  text-align: center;
+  text-decoration: none;
+  opacity: 1;
+}
+.botton img {
+  position: absolute;
+  width: 462px;
+  height: 508px;
+  angle: 0 deg;
+  opacity: 1;
+  top: 418px;
+  left: 64px;
+}
+.hero-stats {
+    position: relative;
+    width: 772px;
+    height: 272px;
+    top: 591px;
+    left: 428px;
+    border-radius: 144px;
+    padding-top: 40px;
+    padding-right: 88px;
+    padding-bottom: 40px;
+    padding-left: 88px;
+    gap: 8px;
+    /* background-color: #ffffff59; */
+    background: rgb(255 255 255 / 31%);
+
+}
+.stat {
+  display: flex;
+  height: 192px;
+  angle: 0 deg;
+  opacity: 1;
+  gap: 16px;
+  padding: 10px;
+  box-sizing: border-box;
+  align-items: baseline;
+}
+.stat__number {
+  display: flex;
+  position: relative;
+  top: -59px;
+  width: 38px;
+  right: -54px;
+  height: 36px;
+  angle: 0 deg;
+  opacity: 1;
+  font-family: Poppins;
+  font-weight: 600;
+  font-style: SemiBold;
+  font-size: 24px;
+  leading-trim: NONE;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-decoration: underline 4px;
+  padding-bottom: 4px;
+  color: #363830;
+}
+.stat__text {
+  width: 204px;
+  height: 120px;
+text-align: left;
+
+  opacity: 1;
+
+  font-weight: 400;
+
+  font-size: 16px;
+  line-height: 100%;
+}
